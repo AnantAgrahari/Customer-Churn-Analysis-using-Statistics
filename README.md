@@ -25,7 +25,7 @@ The focus is on **practical statistical reasoning**, **decision support**, and *
 ## Analytical Approach
 The analysis followed a structured, phase-wise statistical framework:
 
-1. Data cleaning and type correction
+1. Data Preparation
 2. Exploratory data analysis
 3. Descriptive statistics (mean, median, standard deviation, quartiles)
 4. Outlier analysis using IQR
